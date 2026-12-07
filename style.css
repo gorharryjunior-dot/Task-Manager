@@ -1,0 +1,10 @@
+
+body{background:#080d18;color:white;font-family:Arial;padding:30px}
+main{max-width:650px;margin:auto;background:#151f30;padding:30px;border-radius:12px}
+span{color:#00d9ff}
+form{display:flex;gap:10px}
+input{flex:1;padding:14px;background:#202d40;color:white;border:0;border-radius:5px;min-width:0}
+button{background:#00d9ff;border:0;padding:12px;border-radius:5px;cursor:pointer;margin:4px}
+li{background:#202d40;margin:12px 0;padding:14px;border-radius:7px;display:flex;justify-content:space-between;gap:10px}
+.done{text-decoration:line-through;color:#8b9bab}
+.filters{margin-top:20px}

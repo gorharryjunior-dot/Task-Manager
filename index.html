@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>TASK<span>MASTER</span></h1>
+        <p>Organize your daily activities</p>
+        <form id="form">
+            <input id="task" placeholder="Enter a new task..." required>
+            <button>Add Task</button>
+        </form>
+        <div class="filters">
+            <button onclick="filter('all')">All</button>
+            <button onclick="filter('active')">Pending</button>
+            <button onclick="filter('done')">Completed</button>
+        </div>
+        <ul id="list"></ul>
+        <p id="summary"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
